@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1795327536 source:c:\users\wail\onedrive\desktop\new folder (2)\caluculate address\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
